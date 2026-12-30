@@ -1,6 +1,6 @@
 cask "unmouse" do
-  version "0.1.1"
-  sha256 "82686e0f4141e3e5516545ce11d37e95f3ad0b940b0b3ac610366e72b863b01f"
+  version "0.1.3"
+  sha256 "6d144bcacf7d185c975287a4c665ee17ef32ed2f7fc900a659742c0fe16015f6"
 
   url "https://github.com/marchellll/unmouse/releases/download/v#{version}/Unmouse-#{version}.dmg"
   name "Unmouse"
